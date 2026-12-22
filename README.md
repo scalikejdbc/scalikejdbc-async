@@ -30,7 +30,7 @@ Add `scalikejdbc-async` to your dependencies.
 
 ```scala
 libraryDependencies ++= Seq(
-  "org.scalikejdbc"       %% "scalikejdbc-async" % "0.19.+",
+  "org.scalikejdbc"       %% "scalikejdbc-async" % "0.20.0",
   "com.github.jasync-sql" %  "jasync-postgresql" % "2.2.+", // Add this if you go with PostgreSQL
   "com.github.jasync-sql" %  "jasync-mysql"      % "2.2.+", // Add this if you go with MySQL / MariaDB
   "org.slf4j"             %  "slf4j-simple"      % "1.7.+" // Add you preferred slf4j implementation
